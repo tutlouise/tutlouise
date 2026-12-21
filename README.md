@@ -64,4 +64,5 @@ Rust · Go · JavaScript · Win32 · UI Automation · Direct3D · Model Context 
 
 Questions about clippy go to its [Discussions](https://github.com/tutlouise/clippy/discussions).
 For anything else, open an issue on the project it is about.
-<!-- X: when the new account exists, add here:  X: [@handle](https://x.com/handle) -->
+
+X: [@monkey_smoothie](https://x.com/monkey_smoothie)
